@@ -1,5 +1,6 @@
 :root {
     --section-width: 800px;
+    --detail: #f64;
 }
 
 html {
@@ -7,6 +8,8 @@ html {
   font-family: sans-serif;
   font-size: 16px;
   line-height: 150%;
+  background-color: #212;
+  color: #fdd;
 }
 
 body {
@@ -22,7 +25,7 @@ section {
 }
 
 a {
-  color: #000;
+  color: var(--detail);
 }
 
 header {
@@ -106,6 +109,17 @@ summary {
 /*******************************************************************************
  * Partners */
 
+.partners {
+  background-image: linear-gradient(#fff0 0%, #fffb 15%, #fffb 85%, #fff0 100%);
+  color: #000;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+.partners a {
+  color: #003;
+}
+
 .partners img {
   margin: 30px;
   max-height: 72px;
@@ -165,7 +179,7 @@ summary {
 .speaker .avatar {
   height: 60px;
   clip-path: circle();
-  border: 3px solid black;
+  border: 3px solid var(--detail);
   border-radius: 100%;
 }
 
@@ -189,7 +203,6 @@ summary {
   height: 24px;
   margin-right: 6px;
   width: 24px;
-  opacity: 0.7;
 }
 
 .speaker .title {
@@ -202,6 +215,9 @@ summary {
 
 .speaker .links a {
   background-size: 24px 24px !important;
+
+  /* Maps the icons original color (#000) to something close to var(--detail) */
+  filter: invert(.43) sepia() hue-rotate(-37deg) saturate(4.2);
 }
 
 .speaker .links .github   { background: url("/images/icons/github.svg")   }

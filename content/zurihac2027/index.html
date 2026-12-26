@@ -1,5 +1,16 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="melt" x="-5%" y="-10%" width="110%" height="130%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018 0.009" numOctaves="1" seed="4" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="26" xChannelSelector="R" yChannelSelector="G" result="warped"/>
+    <feGaussianBlur in="warped" stdDeviation="3"/>
+    <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 14 -6" result="goo"/>
+    <feComposite in="warped" in2="goo" operator="in" result="top"/>
+    <feMerge><feMergeNode in="goo"/><feMergeNode in="top"/></feMerge>
+  </filter>
+</svg>
+
 <header>
-    ZuriHac 2027
+  ZuriHac 2027
 </header>
 
 <section>
@@ -24,8 +35,7 @@
   </p>
 </section>
 
-<div style="margin: 0 auto; padding: 1em; background-color: #000a; font-size: 150%;">
-  <!-- <a target="_blank" style="color: #eee" href="https://zureg.zfoh.ch/register">Registration is now open!</a> -->
+<div style="margin: 3em auto; padding: 1em; background-color: #000a; font-size: 150%;">
   <span style="color: #eee">Registration opens in February</span>
 </div>
 
@@ -227,7 +237,7 @@
 </section>
 
 <h1 id="partners" style="margin-top: 2em">Supported by</h1>
-<div class="partners">
+<div class="partners liquid-chrome">
   <h2 id="community-partners" style="border: none">Community Partners</h2>
   <a href="https://bobkonf.de/" target="_blank"><img alt="BOB Konf" src="/images/s43/bob-conf.png"></a>
   <a href="https://www.ch-open.ch/" target="_blank"><img alt="CH Open" src="/images/s43/chopen.png"></a>

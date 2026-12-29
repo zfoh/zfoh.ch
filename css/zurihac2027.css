@@ -41,7 +41,6 @@ h1::before, h1::after { content: "-" }
 
 h2 {
   font-size: 40px;
-  margin-top: 2em;
 }
 
 summary {
